@@ -64,7 +64,7 @@
     "simple-websocket": "^9.0.0",
     "styled-components": "6.4.1",
     "ulid": "^3.0.1",
-    "undici": "6.24.0",
+    "undici": "6.28.0",
     "yargs": "17.0.1"
   },
   "devDependencies": {
