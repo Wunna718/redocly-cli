@@ -58,7 +58,7 @@
     "husky": "^9.1.7",
     "jsdom": "^27.2.0",
     "json-schema-to-ts": "^3.0.0",
-    "json-server": "1.0.0-beta.3",
+    "json-server": "1.0.0-beta.15",
     "lint-staged": "^15.4.3",
     "outdent": "^0.7.1",
     "oxfmt": "^0.33.0",
